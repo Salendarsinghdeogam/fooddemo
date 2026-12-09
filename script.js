@@ -290,7 +290,7 @@ document.getElementById("filters").addEventListener("click", function(event) {
 
 document.getElementById("cartButton").addEventListener("click", function() {
 
-    cartOverlay.classList.add("open");
+    window.location.href = "cart.html";
 
 });
 
